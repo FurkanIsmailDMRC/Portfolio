@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyPortfolio</title>
+
+    <link rel="stylesheet" href="bootstrap-5.3.3-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="Style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body style="background-color: #dce1de;">
+    <!-- BİRİNCİ NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark row" style="background-color: #1f2421;">
+        <div class="container col ms-3 ms-md-5">
+            <a class="navbar-brand d-flex flex-column lh-1 text-decoration-none" href="index.html">
+                <span class="fw-bold fs-2 text-white">MY</span>
+                <span class="fw-light fs-5 text-white" style="letter-spacing: 1px;">PORTFOLIO</span>
+            </a>
+        </div>
+        <div class="col-auto ms-auto me-3 me-md-5 d-flex align-items-center gap-3">
+            <h2 class="navbar-brand d-flex flex-column lh-1 text-decoration-none text-end" href="index.html">
+                <span class="fw-light fs-4 text-white">FURKAN İSMAİL</span>
+                <span class="fw-bold fs-2 text-white" style="letter-spacing: 1px;">DEMİRCİ</span>
+            </h2>
+        </div>
+    </nav>
+
+    <!-- İKİNCİ NAVBAR -->
+    <nav
+        class="sub-navbar navbar navbar-expand-lg navbar-dark border border-1 border-bottom-0 border-start-0 border-end-0 border-white ">
+        <div class="container">
+            <span class="text-white fw-semibold d-lg-none">Menu</span>
+            <button class="navbar-toggler border-white ms-auto" type="button" data-bs-toggle="collapse"
+                data-bs-target="#subNavMenu" aria-controls="subNavMenu" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-center" id="subNavMenu">
+                <div class="navbar-nav align-items-lg-center">
+                    <div class="sub-dropdown">
+                        <button class="sub-btn">Technical Projects</button>
+                        <div class="sub-menu">
+                            <a style="color: white;" href="Teknofest.html">Teknofest 2024 U.U.S.</a>
+                            <a style="color: white;" href="electronicprojects.html">Electronic Projects</a>
+                        </div>
+                    </div>
+                    <div class="sub-dropdown">
+                        <button class="sub-btn">Social Projects</button>
+                        <div class="sub-menu">
+                            <a style="color: white;" href="41teen.html">41 Teen Program</a>
+                        </div>
+                    </div>
+                    <div class="sub-dropdown">
+                        <button class="sub-btn">Global Exp.</button>
+                        <div class="sub-menu">
+                            <a style="color: white;" href="erasmus.html">Erasmus+ 2025 Romania Internship</a>
+                            <a style="color: white;" href="pisa.html">International Pisa Exam</a>
+                        </div>
+                    </div>
+                    <div class="sub-dropdown">
+                        <button class="sub-btn">Independent Projects & Hobbies</button>
+                        <div class="sub-menu">
+                            <a style="color: white;" href="#">Tales Of Cleavon Fantasy World</a>
+                        </div>
+                    </div>
+                    <div>
+                        <a href="Skills.html" class="sub-btn text-decoration-none text-white d-inline-block">Skills</a>
+                    </div>
+                    <div>
+                        <a href="DigitalGarden.html"
+                            class="sub-btn text-decoration-none text-white d-inline-block">Digital
+                            Garden</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!--Ana Menü-->
+    <section>
+        <div class="container col">
+            <h1 class="fw-bold text-center my-4">MY ROBOTİC PROJECTS</h1>
+            <div class="container p-0">
+                <h4 class="fw-light text-start mt-3">Robotic Arm</h4>
+                <div class="row mx-0">
+                    <div class="col-12 col-md-9">
+                        <p class="ms-3 mt-2" style="text-indent: 30px;">In June 2024, I was making a robotic arm for a
+                            school
+                            project. I downloaded a 3D
+                            model online and even bought my first 3D printer just for this. The build was simple: an
+                            Arduino
+                            and standard blue micro servos (SG90).
+                        </p>
+                        <p class="ms-3" style="text-indent: 30px;">
+                            The night before the deadline, around 3:00 AM, the arm just wouldn't lift its own weight. I
+                            was
+                            using 4 AA batteries (1.5V each), and out of pure exhaustion, I thought adding 2 more
+                            batteries
+                            would solve the torque problem. Instead, the sudden extra voltage short-circuited a battery,
+                            which caught fire and charred my desk. The rest of the electronics were actually fine, but
+                            the
+                            stress and frustration got the best of me. I broke down, cried, smashed the arm, and threw
+                            everything into the trash.
+                        </p>
+                        <p class="ms-3" style="text-indent: 30px;">
+                            The next morning, my family persuaded me to take the parts to school anyway. Right before
+                            the
+                            exam class, I built an emergency version using ice cream sticks and hot glue. Strangely
+                            enough,
+                            the lightweight wood solved the weight issue that the 3D-printed body caused, and the servos
+                            worked fine. I ended up getting a full score.
+                        </p>
+                        <p class="ms-3" style="text-indent: 30px;">
+                            Even though it worked out, that night left a mark. It turned me off from electronics and
+                            heavily
+                            influenced my university choices, pushing me to focus on computer engineering and software
+                            instead.
+                        </p>
+                    </div>
+                    <div class="col-12 col-md-3 mt-3 mt-md-0 text-center">
+                        <video class="w-100 rounded-5 d-block mx-auto mx-md-0" src="video/RoboticArm.mp4" controls
+                            style="max-height: 350px; object-fit: cover;max-width: 200px;"></video>
+                    </div>
+                </div>
+                <h4 class="fw-light text-start mt-3">Some of my other electronic projects</h4>
+                <div class="container p-0 ms-4">
+                    <ul>
+                        <li>
+                            <u class="text-decoration-none">Bluetooth Car</u>
+                            <u class="text-decoration-none"></u>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Footer-->
+    <section>
+        <footer class="site-footer py-4 mt-5" style="background-color: #1f2421;">
+            <div class="container">
+                <div
+                    class="row align-items-center justify-content-between pb-3 mb-3 border-bottom border-secondary border-opacity-25">
+                    <div class="d-flex align-items-center gap-2 flex-wrap">
+                        <span class="text-white-50 small">My Email:</span>
+                        <a href="mailto:furkanismaildemirci@gmail.com"
+                            class="text-white text-decoration-none text-break">
+                            <a href="mailto:furkanismaildemirci@gmail.com" class="text-white text-decoration-none">
+                                furkanismaildemirci@gmail.com
+                            </a>
+                    </div>
+                    <div class="d-flex align-items-center gap-2 flex-wrap">
+                        <span class="text-white-50 small">My Fantasy World Project:</span>
+                        <a href="#" class="text-white text-decoration-none small fw-semibold link-light">Tales of
+                            Cleavon</a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 text-md-end">
+                    <div class="d-flex align-items-center justify-content-start justify-content-md-end gap-3">
+                        <a href="https://instagram.com/furkanismail_dmrc" target="_blank"
+                            class="text-white-50 text-white-hover fs-4 social-icon transition-all" title="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+
+                        <a href="https://github.com/FurkanIsmailDMRC" target="_blank"
+                            class="text-white-50 text-white-hover fs-4 social-icon transition-all" title="GitHub">
+                            <i class="bi bi-github"></i>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/furkan-ismail-demirci-ba28092b3" target="_blank"
+                            class="text-white-50 text-white-hover fs-4 social-icon transition-all" title="LinkedIn">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="row">
+                <div class="col-12 text-center text-md-start">
+                    <p class="mb-0 text-white-50 small">
+                        © 2026 <strong class="text-white">Furkan İsmail Demirci</strong>. All rights reserved.
+                    </p>
+                </div>
+            </div>
+            </div>
+        </footer>
+    </section>
+
+    <script src="bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="Script.Js"></script>
+</body>
+
+</html>
