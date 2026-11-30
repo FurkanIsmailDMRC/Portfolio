@@ -23,7 +23,7 @@ Personal portfolio and digital garden showcasing technical projects, experiences
 * **Technical Projects (`Teknofest.html`, `electronicprojects.html`):** TEKNOFEST 2024 Unmanned Underwater Vehicle finals and electronics work.
 * **Social Projects (`41teen.html`):** 41 Genç initiative.
 * **Global Experiences (`erasmus.html`, `pisa.html`):** Erasmus mobility / TotalSoft internship in Romania and PISA.
-* **Hobbies & Independent Projects (`Thatsme.html` / related pages):** Original fictional worldbuilding universe.
+* **Hobbies & Independent Projects (not ready yet):** Original fictional worldbuilding universe.
 * **Skills (`Skills.html`):** Core skills and tools.
 * **Digital Garden (`DigitalGarden.html`):** Evolving notes and essays inspired by Steph Ango.
 
@@ -31,7 +31,7 @@ Personal portfolio and digital garden showcasing technical projects, experiences
 
 <!-- Add your screenshots inside the img/ folder and update file names if needed -->
 ![Home Page](img/home.png)
-![Skills and Sections](img/skills.png)
+![Digital Garden Page](img/DigitalGarden.png)
 
 ## Tech Stack
 
