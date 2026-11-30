@@ -31,7 +31,7 @@ Personal portfolio and digital garden showcasing technical projects, experiences
 
 <!-- Add your screenshots inside the img/ folder and update file names if needed -->
 ![Home Page](img/home.png)
-![Digital Garden Page](img/DigitalGarden.png)
+![Digital Garden Page](img/ElectronicProjects.png)
 
 ## Tech Stack
 
